@@ -14,7 +14,9 @@ common directories:
 
 Basic commands
 
-ls, cd, pwd, cat, echo, man, exit/logout/CTrl+D, clear, which, 
+ls, cd, pwd, cat, echo, man, exit/logout/CTrl+D, clear, which, pe 
+
+Environment variable : echo $PATH
 
 
 

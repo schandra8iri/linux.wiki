@@ -21,13 +21,28 @@ They provide a tree-like structure.
 
 Try: 
 
-print the current directory 
-``` pwd ```
+1. print the current directory 
+2. list all directory
+3. change to some directory 
+4. list all file and directory in this directory
+5. move back to previous directory
+
+``` 
+pwd 
+```
 
 
 Basic commands
 
-ls, cd, pwd, cat, echo, man, exit/logout/CTrl+D, clear, which, pe 
+ls, cd, pwd, cat, echo, man, exit/logout/CTrl+D, clear, which, 
+
+pwd
+
+ls
+
+ls -l 
+
+
 
 Environment variable: echo $PATH
 

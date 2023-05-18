@@ -34,7 +34,7 @@ pwd
 
 Basic commands
 
-pwd : 
+pwd : echo $OLDPWD | echo $OLDPWD
 
 ls : ls | ls -l | ls -a | ls -t | ls -r | 
 

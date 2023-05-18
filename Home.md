@@ -21,7 +21,8 @@ They provide a tree-like structure.
 
 Try: 
 
-print the current directory ''' pwd'''
+print the current directory 
+``` pwd ```
 
 
 Basic commands

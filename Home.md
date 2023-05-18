@@ -40,10 +40,13 @@ ls : ls | ls -l | ls -a | ls -t | ls -r |
 
 cd : cd . | cd .. | cd /somedir | cd - 
  
-mkdir : 
+mkdir : mkdir | mkdir -p | 
 
-rmdir:
+rmdir: rmdir | rmdir -p | 
 
+rm:rm | rm -rf | 
+
+NOTE : there is no trash / recycle bin to recover
 
 cat, 
 

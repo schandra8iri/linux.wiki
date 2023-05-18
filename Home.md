@@ -1,1 +1,20 @@
 Welcome to the linux wiki!
+
+
+Notes:
+
+1. Shell is a command line interpreter 
+2. Terminal, prompt, $ vs #, sudo (Super User Do)
+3. Tilde (~) - home path
+
+Files and Directory 
+
+common directories: 
+/ - ROOT, /bin - binary , /etc - config, /home home, /opt optional or 3rd party, /tmp temporary , /usr user related, /var logs etc
+
+Basic commands
+ls, cd, pwd, cat, echo, man, exit/logout/CTrl+D, clear, which, 
+
+
+
+

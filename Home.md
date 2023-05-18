@@ -7,7 +7,7 @@ Notes:
 2. Terminal, prompt, $ vs #, sudo (Super User Do)
 3. Tilde (~) - home path
 
-### Files and Directory 
+## Files and Directory 
 
 common directories: 
 / - ROOT, /bin - binary , /etc - config, /home home, /opt optional or 3rd party, /tmp temporary , /usr user related, /var logs etc
@@ -16,9 +16,16 @@ Basic commands
 
 ls, cd, pwd, cat, echo, man, exit/logout/CTrl+D, clear, which, pe 
 
-Environment variable : echo $PATH
+Environment variable: echo $PATH
 
-man cat, cat --help
+man cat or cat --help
+
+
+### List command
+ls, ls -l, ls -a, 
+
+
+
 
 
 

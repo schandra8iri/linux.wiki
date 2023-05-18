@@ -36,7 +36,7 @@ Basic commands
 
 pwd : echo $OLDPWD | echo $OLDPWD
 
-ls : ls | ls -l | ls -a | ls -t | ls -tr | ls -R | ls -d | ls -ltra
+ls : ls | ls -l | ls -a | ls -t | ls -tr | ls -R | ls -d |ls -b| ls -ltra
 
 tree: tree | tree -d 
 

@@ -18,6 +18,8 @@ ls, cd, pwd, cat, echo, man, exit/logout/CTrl+D, clear, which, pe
 
 Environment variable : echo $PATH
 
+man cat, cat --help
+
 
 
 

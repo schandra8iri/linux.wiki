@@ -27,6 +27,10 @@ ls, ls -l, ls -a,
 
 
 
+Commands List
+ls
+cat
+cal
 
 
 

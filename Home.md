@@ -40,6 +40,10 @@ ls : ls | ls -l | ls -a | ls -t | ls -r |
 
 cd : cd . | cd .. | cd /somedir | cd - 
  
+mkdir : 
+
+rmdir:
+
 
 cat, 
 

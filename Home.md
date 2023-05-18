@@ -34,13 +34,25 @@ pwd
 
 Basic commands
 
-ls, cd, pwd, cat, echo, man, exit/logout/CTrl+D, clear, which, 
+pwd : 
 
-pwd
+ls : ls | ls -l | ls -a | ls -t | ls -r | 
 
-ls
+cd : cd . | cd .. | cd /somedir | cd - 
+ 
 
-ls -l 
+cat, 
+
+echo, 
+
+man, 
+
+exit/logout/CTrl+D, 
+
+clear, 
+
+which, 
+
 
 
 

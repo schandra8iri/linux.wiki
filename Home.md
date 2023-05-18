@@ -44,6 +44,11 @@ cd : cd . | cd .. | cd /somedir | cd -
  
 mkdir : mkdir | mkdir -p | 
 
+
+NOTE: space in the name is not a good practice, use hyphen (-) or Underscored (_) instead. CamelCase is also a best practice
+
+
+
 rmdir: rmdir | rmdir -p | 
 
 rm:rm | rm -rf | 

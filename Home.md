@@ -67,7 +67,7 @@ clear,
 
 which, 
 
-
+uname -r  
 
 
 Environment variable: echo $PATH
@@ -90,6 +90,7 @@ cat
 
 cal
 
+uname
 
 
 
